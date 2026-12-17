@@ -75,8 +75,7 @@ window.siteData = {
       news: [
         {
           date: "2026.12",
-          title: "🔥 CV-OPSD 被 ICLR 2027 接收！",
-          description: "我们的论文 CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation 被 ICLR 2027 接收。"
+          title: "🔥 CV-OPSD 被 ICLR 2027 接收！"
         },
         {
           date: "2026.07",
@@ -130,7 +129,20 @@ window.siteData = {
       conferencePapers: [
         {
           title: "CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation",
+          authors: [
+            { text: "T Zhang", me: true },
+            { text: ", J Chen, T Qin, L Wen" }
+          ],
           venue: "ICLR 2027",
+          status: "会议论文"
+        },
+        {
+          title: "VisWordBench: Bridging the Gap in Cross-modal Reasoning for Multimodal Large Language Models",
+          authors: [
+            { text: "T Zhang*", me: true },
+            { text: ", J Chen*, Y Cheng, D Zhu, H Zheng, L Wen" }
+          ],
+          venue: "ECCV 2026",
           status: "会议论文"
         },
         {
@@ -269,8 +281,7 @@ window.siteData = {
       news: [
         {
           date: "2026.12",
-          title: "🔥 CV-OPSD accepted to ICLR 2027!",
-          description: "Our paper CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation was accepted to ICLR 2027."
+          title: "🔥 CV-OPSD accepted to ICLR 2027!"
         },
         {
           date: "2026.07",
@@ -324,7 +335,20 @@ window.siteData = {
       conferencePapers: [
         {
           title: "CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation",
+          authors: [
+            { text: "T Zhang", me: true },
+            { text: ", J Chen, T Qin, L Wen" }
+          ],
           venue: "ICLR 2027",
+          status: "Conference Paper"
+        },
+        {
+          title: "VisWordBench: Bridging the Gap in Cross-modal Reasoning for Multimodal Large Language Models",
+          authors: [
+            { text: "T Zhang*", me: true },
+            { text: ", J Chen*, Y Cheng, D Zhu, H Zheng, L Wen" }
+          ],
+          venue: "ECCV 2026",
           status: "Conference Paper"
         },
         {
