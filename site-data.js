@@ -1,6 +1,6 @@
 window.siteData = {
   defaultLanguage: "zh",
-  lastUpdated: "2026-09-17",
+  lastUpdated: "2026-12-18",
 
   shared: {
     photo: "assets/profile.jpg",
@@ -13,7 +13,7 @@ window.siteData = {
         style: "secondary"
       },
       { key: "github", label: { zh: "GitHub", en: "GitHub" }, url: "https://github.com/aurorasolitude", style: "secondary" },
-      { key: "cv", label: { zh: "简历", en: "CV" }, url: "assets/cv.pdf?v=20260804", style: "secondary" }
+      { key: "cv", label: { zh: "简历", en: "CV" }, url: "assets/cv.pdf?v=20261218", style: "secondary" }
     ]
   },
 
@@ -74,6 +74,11 @@ window.siteData = {
 
       news: [
         {
+          date: "2026.12",
+          title: "🔥 CV-OPSD 被 ICLR 2027 接收！",
+          description: "我们的论文 CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation 被 ICLR 2027 接收。"
+        },
+        {
           date: "2026.07",
           title: "🔥 新论文上线！",
           description: "我们的论文 Efficient Spatio-Temporal Grounding with Multimodal Large Models via Second-Level Tracking and RL Verification 已发布在 arXiv。"
@@ -109,7 +114,12 @@ window.siteData = {
 
       experience: [
         {
-          date: "2025.05 - 至今",
+          date: "2026.12 - 至今",
+          title: "实习生",
+          organization: "月之暗面（Moonshot AI）"
+        },
+        {
+          date: "2025.05 - 2026.11",
           title: "算法实习生",
           organization: "Z.ai",
           location: "北京，中国",
@@ -118,6 +128,11 @@ window.siteData = {
       ],
 
       conferencePapers: [
+        {
+          title: "CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation",
+          venue: "ICLR 2027",
+          status: "会议论文"
+        },
         {
           title: "OmniDPO: A Preference Optimization Framework to Address Omni-Modal Hallucination",
           authors: [
@@ -253,6 +268,11 @@ window.siteData = {
 
       news: [
         {
+          date: "2026.12",
+          title: "🔥 CV-OPSD accepted to ICLR 2027!",
+          description: "Our paper CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation was accepted to ICLR 2027."
+        },
+        {
           date: "2026.07",
           title: "🔥 New paper released!",
           description: "Our paper Efficient Spatio-Temporal Grounding with Multimodal Large Models via Second-Level Tracking and RL Verification is now available on arXiv."
@@ -288,15 +308,25 @@ window.siteData = {
 
       experience: [
         {
-          date: "2025.05 - Present",
+          date: "2026.12 - Present",
+          title: "Intern",
+          organization: "Moonshot AI"
+        },
+        {
+          date: "2025.05 - 2026.11",
           title: "Algorithm Intern",
           organization: "Z.ai",
           location: "Beijing, China",
-          description: "Working on foundation training for multimodal large language models, with contributions to GLM-4.1V-Thinking, GLM-4.5V, GLM-4.6V, GLM-5V-Turbo, and related models."
+          description: "Worked on foundation training for multimodal large language models, with contributions to GLM-4.1V-Thinking, GLM-4.5V, GLM-4.6V, GLM-5V-Turbo, and related models."
         }
       ],
 
       conferencePapers: [
+        {
+          title: "CV-OPSD: Self-Evolving Long-Context Reasoners via Zero-Annotation Clean-View On-Policy Self-Distillation",
+          venue: "ICLR 2027",
+          status: "Conference Paper"
+        },
         {
           title: "OmniDPO: A Preference Optimization Framework to Address Omni-Modal Hallucination",
           authors: [
